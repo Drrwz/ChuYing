@@ -25,3 +25,7 @@
 每日累计PK场次超过1000场，将不再获得经验）  
 -小心使用褚嬴（7、外挂刷分处理原则
 外挂刷分，一经发现将会严肃处理，清除对应学科的等级、经验和排行；）
+## 构建
+JDK 17、Android SDK Platform 35、Build-Tools 35.0.1。  
+./gradlew :app:assembleDebug  
+输出：app/build/outputs/apk/debug/app-debug.apk。
