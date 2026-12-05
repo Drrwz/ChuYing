@@ -12,3 +12,5 @@
 -修复：需要手动输入正确答案才可答题的bug  
 -减少：对小猿的支持
 ## 使用褚嬴
+1.在[Releases](https://github.com/Drrwz/ChuYing/releases)中下载最新版本并安装
+2.打开褚嬴，依次点击
