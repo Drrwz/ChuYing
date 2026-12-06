@@ -1,8 +1,8 @@
 # ChuYing
 作业帮口算PK比大小自动化工具  
 基于[KousuanPkAssistant-v0.9.1](https://github.com/KkinW-dev/KousuanPkAssistant)使用AI改进  
-褚嬴0.40.0已测试过作业帮14.56.2版本  
-未在所有实体机上测试褚嬴所有功能，可能存在bug
+褚嬴0.40.0已在作业帮14.56.2测试过  
+**未在所有实体机上测试褚嬴0.40.0所有功能，可能存在bug**
 ## 为什么选择褚嬴
 ### 相比KousuanPkAssistant-v0.9.1：  
 -界面更漂亮  
